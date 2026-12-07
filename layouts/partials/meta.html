@@ -35,6 +35,14 @@
   {{ else }}
     {{ $desc = site.Params.description  }}
   {{ end }}
+{{/* Keep descriptions in the length search engines accept: pad very short ones, cut long ones at a word. */}}
+{{ $desc = trim (replaceRE `\s+` " " ($desc | markdownify | plainify | htmlUnescape)) " " }}
+{{ if lt (len $desc) 70 }}
+  {{ $desc = printf "%s. By Dr Arun Mitra Peddireddy, public health researcher." (strings.TrimRight "." $desc) }}
+{{ end }}
+{{ if gt (len $desc) 160 }}
+  {{ $desc = printf "%s..." (strings.TrimRight " .,;:" (replaceRE `\s+\S*$` "" (substr $desc 0 157))) }}
+{{ end }}
 <meta name="description" content="{{ $desc }}">
 
 <!--opengraph tags-->

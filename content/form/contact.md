@@ -1,5 +1,6 @@
 ---
 date: "2019-02-25T13:38:41-06:00"
+meta_description: "Contact Dr Arun Mitra Peddireddy, Department of Community and Family Medicine, AIIMS Bibinagar, Hyderabad. Send a message or connect on social media."
 description: 
   Interested in seeing my work? Don’t be a stranger... Feel free to send me an email <i class="fas fa-envelope fab-5x"></i> **`contact@arunmitra.com`** if you have any questions, or want to say Hello! <p /> <br/> <h2>Where I Work</h2>  <p />  <i class="fas fa-compass fab-5x"></i> Department of Community and Family Medicine,<br/> <br/> <i class="fas fa-map-marker-alt fab-5x"></i> Second Floor, Academic Block, AIIMS Bibinagar, Hyderabad <br/><br/><iframe src="https://www.google.com/maps?q=AIIMS+Bibinagar,+Hyderabad&output=embed" width="100%" height="80%" style="border:0;" allowfullscreen="" loading="lazy"></iframe><p /> 
  You can also contact me on social media. <br/>  Click below. 
