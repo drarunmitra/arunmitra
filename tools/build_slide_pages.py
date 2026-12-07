@@ -41,6 +41,9 @@ TEACHING = [
     ("india_health_policy_lecture_2", "India's Health Policy, Lecture 2", "Building the system (1946 to 2004)", "2026-10-12"),
     ("measures_of_dispersion", "Measures of Dispersion", "How spread out is the data?", "2026-10-27"),
     ("india_health_policy_lecture_3", "India's National Health Policy, Lecture 3", "Evolution and current status", "2026-10-30"),
+    ("india_health_policy_lecture_4", "India's National Digital Health Policy, Lecture 4", "", "2026-11-05"),
+    ("history-of-medicine", "History of Medicine and Public Health", "Four lectures for MBBS Community Medicine", "2026-11-15"),
+    ("health-education-communication", "Health Education and Communication", "Two lectures for MBBS Phase III", "2026-12-07"),
 ]
 
 # (repo, title, subtitle, date, event)

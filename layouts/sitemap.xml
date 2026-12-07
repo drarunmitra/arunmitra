@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range .Data.Pages }}
-  {{- if not (or (eq .Kind "taxonomy") (eq .Kind "term") (eq .Kind "section" | and (eq .Section "contributors")) (in (slice "/elements/" "/contributors/" "/license/" "/form/") .RelPermalink)) }}
+  {{- if not (or (eq .Kind "taxonomy") (eq .Kind "term") (eq .Kind "section" | and (eq .Section "contributors")) (in (slice "/elements/" "/contributors/" "/license/" "/form/" "/training/workshops/") .RelPermalink)) }}
   <url>
     <loc>{{ .Permalink }}</loc>{{ if not .Lastmod.IsZero }}
     <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}

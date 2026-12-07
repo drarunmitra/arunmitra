@@ -27,8 +27,9 @@
             {{ $leaf := (.Resources.ByType "image").GetMatch "*feature*" }}
             {{ $thumbnail := $leaf | default $branch }}
             <a href="{{ .RelPermalink }}">
+              {{ $item := . }}
               {{ with $thumbnail }}
-              {{ $src := . }}{{ if in (slice "image/png" "image/jpeg") .MediaType.Type }}{{ $src = .Resize "480x webp q82" }}{{ end }}<img src="{{ $src.RelPermalink | absURL }}" width="{{ $src.Width }}" height="{{ $src.Height }}" loading="lazy" decoding="async" style="height:auto" align="left" class="mw-100 db" alt="{{ $page.Params.image_alt }}">
+              {{ $src := . }}{{ if in (slice "image/png" "image/jpeg") .MediaType.Type }}{{ $src = .Resize "480x webp q82" }}{{ end }}<img src="{{ $src.RelPermalink | absURL }}" width="{{ $src.Width }}" height="{{ $src.Height }}" loading="lazy" decoding="async" style="height:auto" align="left" class="mw-100 db" alt="{{ $item.Params.image_alt | default ($item.Title | plainify) }}">
             {{ end }}
             </a>
           </figure>

@@ -40,6 +40,9 @@ TEACHING = {
     "india-health-policy-lecture-2": ("a longer timeline with milestone dots and a small building-blocks stack in front of a silhouette of India", "green and navy", "POLICY 2"),
     "india-health-policy-lecture-3": ("a timeline arrow reaching today with a document icon in front of a silhouette of India", "teal and saffron", "POLICY 3"),
     "measures-of-dispersion": ("a narrow bell curve and a wide bell curve with a range bar underneath", "purple and orange", "DISPERSION"),
+    "india-health-policy-lecture-4": ("a mobile phone with a digital health record in front of a silhouette of India", "blue and saffron", "DIGITAL HEALTH"),
+    "history-of-medicine": ("an old scroll beside an antique microscope and an hourglass, on a plain solid pale-blue-grey background, with the label inside the hexagon border and nothing outside it", "sepia and deep teal", "HISTORY"),
+    "health-education-communication": ("a megaphone with speech bubbles reaching a small group of people", "coral and navy", "HEALTH ED"),
 }
 TALK = {
     "ism-talk": ("Ayurveda herbs flowing into clean line charts and a rising trend line", "warm green and brown", "NCD DATA"),
