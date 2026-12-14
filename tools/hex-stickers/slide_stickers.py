@@ -42,6 +42,7 @@ TEACHING = {
     "measures-of-dispersion": ("a narrow bell curve and a wide bell curve with a range bar underneath", "purple and orange", "DISPERSION"),
     "india-health-policy-lecture-4": ("a mobile phone with a digital health record in front of a silhouette of India", "blue and saffron", "DIGITAL HEALTH"),
     "history-of-medicine": ("an old scroll beside an antique microscope and an hourglass, on a plain solid pale-blue-grey background, with the label inside the hexagon border and nothing outside it", "sepia and deep teal", "HISTORY"),
+    "chi-square-test": ("a 2x2 table of observed and expected counts beside the chi-square curve with a shaded right tail, on a plain solid pale-blue-grey background, with the label inside the hexagon border and nothing outside it", "teal and orange", "CHI-SQUARE"),
     "health-education-communication": ("a megaphone with speech bubbles reaching a small group of people", "coral and navy", "HEALTH ED"),
 }
 TALK = {
@@ -56,7 +57,7 @@ TALK = {
 SECTIONS = {"TE": ("content/teaching", TEACHING), "TK": ("content/talk", TALK)}
 
 # used by tools/add_image_alt.py
-ALT_TEXT = {k: {slug: f"Hex sticker showing {c}" for slug, (c, _p, _l) in v[1].items()} for k, v in SECTIONS.items()}
+ALT_TEXT = {k: {slug: "Hex sticker showing " + re.sub(r", on a plain solid.*$", "", c) for slug, (c, _p, _l) in v[1].items()} for k, v in SECTIONS.items()}
 
 
 def prompt(centre, palette, label):
