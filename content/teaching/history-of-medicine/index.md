@@ -18,7 +18,7 @@ links:
   icon_pack: fab
   name: "Source"
   url: https://github.com/drarunmitra/history-of-medicine
-image_alt: "Hex sticker showing an old scroll beside an antique microscope and an hourglass, on a plain solid pale-blue-grey background, with the label inside the hexagon border and nothing outside it"
+image_alt: "Hex sticker showing an old scroll beside an antique microscope and an hourglass"
 ---
 
 Slides for the lecture **History of Medicine and Public Health** (Four lectures for MBBS Community Medicine), from the Department of Community and Family Medicine, AIIMS Bibinagar.

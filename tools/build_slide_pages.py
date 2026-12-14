@@ -43,6 +43,7 @@ TEACHING = [
     ("india_health_policy_lecture_3", "India's National Health Policy, Lecture 3", "Evolution and current status", "2026-10-30"),
     ("india_health_policy_lecture_4", "India's National Digital Health Policy, Lecture 4", "", "2026-11-05"),
     ("history-of-medicine", "History of Medicine and Public Health", "Four lectures for MBBS Community Medicine", "2026-11-15"),
+    ("chi-square-test", "Chi-square Test", "Testing association between categorical variables", "2026-12-08"),
     ("health-education-communication", "Health Education and Communication", "Two lectures for MBBS Phase III", "2026-12-07"),
 ]
 
